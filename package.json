@@ -42,7 +42,7 @@
   "license": "MIT",
   "dependencies": {
     "fs-extra": "^11.2.0",
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.10"
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
