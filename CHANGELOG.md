@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v0.8.7
+- 🔒 Raise the `minimatch` floor to `^11.0.10` to fix GHSA-3924-r96c-gp9w; also update the dev-only `cross-spawn` to 7.1.2 for GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f [#172](https://github.com/kiliman/remix-flat-routes/pull/172)
+- 📦 Update dev dependencies: `prettier` 3.10.3, `all-contributors-cli` 7.0.4, and `semver` 6.3.2 for GHSA-rfgr-cjwv-66j6 [#169](https://github.com/kiliman/remix-flat-routes/pull/169) [#171](https://github.com/kiliman/remix-flat-routes/pull/171) [#174](https://github.com/kiliman/remix-flat-routes/pull/174) [#175](https://github.com/kiliman/remix-flat-routes/pull/175)
+
 ## v0.8.6
 - 🔒 Upgrade `minimatch` to v11 to fix denial-of-service advisories GHSA-3ppc-4f35-3m26, GHSA-7r86-cg39-jmmj, GHSA-23c5-xmqv-rm74 and GHSA-g3hv-75wg-m249 (thanks [@bradbyte](https://github.com/bradbyte)!) [#160](https://github.com/kiliman/remix-flat-routes/pull/160)
 - 🔨 `engines.node` is now `>=20`, matching what `minimatch` has required since 0.7.0 [#161](https://github.com/kiliman/remix-flat-routes/pull/161)
